@@ -110,15 +110,15 @@ We will be creating a small “Hello, World!” program in Python. Here, we will
 
 Type the following in your Python interpreter:
 
-\```sh
+---sh
 print('Hello, World!')
-\```
+---
 
 Once you press `ENTER` to run the program, you’ll receive the following output:
 
-\```
+---
 Hello, World!
-\```
+---
 
 At this point, the program was executed and you received the output expected from the `print()` statement. You can continue to practice by passing other strings to the function.
 ```
@@ -162,9 +162,9 @@ With that said, if a procedure requires you to use a text editor to change an ex
 ```
 Edit the `sample-policy.yaml` file with your preferred text editor. This example uses `nano`.
 
-\```sh
+---sh
 nano sample-policy.yaml
-\```
+---
 
 After making your changes, save and close the file. If you used `nano` to edit the file, do so by pressing `CTRL + O` and then `CTRL + X`. 
 ```
