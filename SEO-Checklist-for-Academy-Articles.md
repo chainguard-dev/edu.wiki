@@ -1,5 +1,6 @@
 ## Title
-- [] Are you using a brief and descriptive title?
+- [ ] Are you using a brief and descriptive title?
+
 Is the title informative?
 Is the title so long that only a portion is shown in results?
 Are all the words in your title necessary?
