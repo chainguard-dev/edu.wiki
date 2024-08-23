@@ -32,8 +32,8 @@
 - [ ] Avoid using generic anchor text like “here” or “article” or the page’s URL
 - [ ] Avoid creating unnecessary links
 ### Step-by-step instructions
-- [ ] If the tutorial centers around a [set of steps like this example](https://www.digitalocean.com/community/tutorials/how-to-create-a-sudo-user-on-ubuntu-quickstart), try and be as obvious as possible with the instructions, writing in a way that would be easy for a machine to parse :)
-![screenshot showinghow the steps from a DigitalOcean article are being rendered in Google results.](https://drive.google.com/file/d/18n0zbkfCLp6pyUzn9zpuV6PXlpbu5TCW/view?usp=sharing)
+- [ ] If the tutorial centers around a [set of steps like this example](https://www.digitalocean.com/community/tutorials/how-to-create-a-sudo-user-on-ubuntu-quickstart), try and be as obvious as possible with the instructions, writing in a way that would be easy for a machine to parse. If Google likes our step headings enough to pull them out as high level instructions, that would be awesome!
+![screenshot showinghow the steps from a DigitalOcean article are being rendered in Google results.](https://imgur.com/a/QhGDXKW)
 
 ### Keeping readers on the page... 
 - [ ] Is your text scannable?
