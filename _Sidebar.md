@@ -1,0 +1,1 @@
+If you have any questions or suggestions regarding our Style Guide, please [create an issue](https://github.com/chainguard-dev/edu/issues/new?template=feature_request.md) and we will follow up accordingly.
