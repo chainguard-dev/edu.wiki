@@ -288,7 +288,7 @@ Chainguard Academy resources are organized based on their location within the Hu
 
 You can organize resources within the same bucket by assigning them a `weight` value in the Hugo front matter. Docs with higher weights will appear lower in, say, the left-hand navigation menu.
 
-It often makes sense to organize docs in Alphabetical order (as in the case of our [Vulnerability Comparison docs](https://edu.chainguard.dev/chainguard/chainguard-images/vuln-comparison/)) but other times we may want to sort docs for different purposes. For example, docs in the Working with Images bucket are sorted by what we think readers will want to know first.
+It often makes sense to organize docs in Alphabetical order (as in the case of our [Vulnerability Comparison docs](https://edu.chainguard.dev/chainguard/chainguard-images/vuln-comparison/)) but other times we may want to sort docs for different purposes. For example, docs in the [Working with Images](https://edu.chainguard.dev/chainguard/chainguard-images/working-with-images/) bucket are sorted by what we think readers will want to know first.
 
 
 ## Other House Style and Grammar Rules
