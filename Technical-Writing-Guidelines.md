@@ -271,7 +271,7 @@ The following should be in every page's front matter:
 
 * `title`: The title of the given doc. The value should be in quotes and written in Title case.
 * `linktitle`: The "short title" of a given doc that appears in the left-hand navigation menu. If no linktitle is given, Hugo will default to using the full title in places where the linktitle would appear.
-* `type`: We only have one "[content type](https://gohugo.io/getting-started/glossary/#content-type)" defined for Chainguard Academy. This field should always be set to "article."
+* `type`: We only have one "[content type](https://gohugo.io/getting-started/glossary/#content-type)" defined for Chainguard Academy. This field should always be set to `article`.
 * `description`: A brief, one- or two-sentence description of the resource.
 * `date`: A timestamp showing the date of initial publication.
 * `lastmod`: A timestamp of the most recent edit to the page.
@@ -279,7 +279,7 @@ The following should be in every page's front matter:
 * `tags`: The tags with which to associate the given resource. In general, there should be at least three tags on each resource. Also, tags should always be written in all caps.
 * `menu`: If set, Hugo adds the page to the given menu or menus. See the menus page for details.
 * `weight`: This is the "weight" of content pages in the lefthand nav, higher weights appear lower in lists.
-* `toc`: This should almost always be set to "true" - this will allow a table of contents to appear at the right side of the resource.
+* `toc`: This should almost always be set to `true` - this will allow a table of contents to appear at the right side of the resource.
 
 
 ## Organizing Resources
@@ -288,7 +288,7 @@ Chainguard Academy resources are organized based on their location within the Hu
 
 You can organize resources within the same bucket by assigning them a `weight` value in the Hugo front matter. Docs with higher weights will appear lower in, say, the left-hand navigation menu.
 
-It often makes sense to organize docs in Alphabetical order (as in the case of our Vulnerability Comparison docs) but other times we may want to sort docs for different purposes. For example, docs in the Working with Images bucket are sorted by what we think readers will want to know first.
+It often makes sense to organize docs in Alphabetical order (as in the case of our [Vulnerability Comparison docs](https://edu.chainguard.dev/chainguard/chainguard-images/vuln-comparison/)) but other times we may want to sort docs for different purposes. For example, docs in the Working with Images bucket are sorted by what we think readers will want to know first.
 
 
 ## Other House Style and Grammar Rules
