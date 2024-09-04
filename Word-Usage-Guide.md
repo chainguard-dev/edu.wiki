@@ -33,6 +33,7 @@ Any terms or phrases should be styled as they appear in this list. For example, 
 * SBOM
 * SBOMs - plural. When writing out the full phrase as a plural, use "Software Bills of Materials"
 * Sigstore
+* single sign-on - note the lower-case usage, per the [Microsoft style guide](https://learn.microsoft.com/en-us/style-guide/a-z-word-list-term-collections/s/single-sign-on-sso)
 * Wolfi
 
 ## Other general rules of thumb
