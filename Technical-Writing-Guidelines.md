@@ -275,6 +275,9 @@ The following should be in every page's front matter:
 * `description`: A brief, one- or two-sentence description of the resource.
 * `date`: A timestamp showing the date of initial publication.
 * `lastmod`: A timestamp of the most recent edit to the page.
+
+> **Note**: You should only update the `lastmod` field of a resource's front matter when it has been fully reviewed and tech tested. Otherwise, it can mess with our automated maintenance reporting.
+
 * `draft`: If sent to `true`, the resource will be hidden from view when published to Academy. This should generally be set to `false`.
 * `tags`: The tags with which to associate the given resource. In general, there should be at least three tags on each resource. Also, tags should always be written in all caps.
 * `menu`: If set, Hugo adds the page to the given menu or menus. See the menus page for details.
