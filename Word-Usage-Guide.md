@@ -17,6 +17,7 @@ Any terms or phrases should be styled as they appear in this list. For example, 
 * Fulcio
 * Gb - gigabit
 * GB - gigabyte
+    * include a space between the number and the unit, meaning "10 MB" instead of "10MB"
 * GitHub
 * Kubernetes - never "kubernetes," "k8s"
 * Linux
