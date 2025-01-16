@@ -2,10 +2,10 @@ One of the most important components of a technical resource is its title.
 
 For Chainguard Academy, there are actually two titles you need to consider:
 
-* The title itself. This is the title that appears at the top of the resource's page and shows up in search results.
-* The "linkTitle". [A linkTitle](https://gohugo.io/content-management/front-matter/#linkTitle) is a Hugo feature that allows you to define a shorter version of a page's title. If defined, this is what will appear in the left-hand navigation menu.
+* The **title** itself. This is the title that appears at the top of the resource's page and shows up in search engine results.
+* The **linkTitle**. [A linkTitle](https://gohugo.io/content-management/front-matter/#linkTitle) is a Hugo feature that allows you to define a shorter version of a page's title. If defined, this is what will appear in the left-hand navigation menu.
 
-Both titles and linkTitles are defined in a resource's [front matter](https://gohugo.io/content-management/front-matter/). Here, we'll dig into best practices and guidelines for creating both.
+Both titles and linkTitles are defined in a resource's [front matter](https://gohugo.io/content-management/front-matter/). Here, we'll dig into best practices and guidelines for creating each.
 
 
 ## Titles
