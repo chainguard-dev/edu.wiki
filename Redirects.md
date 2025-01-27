@@ -5,7 +5,7 @@ Previously, Chainguard Academy used two kinds of redirects.
 - Meta refresh redirects (created by Hugo aliases)
 - 301 redirects (created as rewrite rules in nginx)
 
-In general, 301 redirects are preferred for SRO. The main reason for this is that some spam websites use meta refreshes in conjunction with dark patterns, taking advantage of the fact that a dummy page loads first. However, 301s are a more heavyweight approach and we should be slower to create these kinds of redirects as we go forward.
+In general, 301 redirects are preferred for SEO. The main reason for this is that some spam websites use meta refreshes in conjunction with dark patterns, taking advantage of the fact that a dummy page loads first. However, 301s are a more heavyweight approach and we should be slower to create these kinds of redirects as we go forward.
 
 We've created some infrastructure on edu that replicates all Hugo aliases (aliases in front matter) as 301 redirects. Below are some guidelines for creating these aliases as we move forward.
 
