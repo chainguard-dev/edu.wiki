@@ -1,4 +1,4 @@
-Our goal for these Technical Writing Guideliens is that they will assist Chainguard's employees, customers, and users with with producing and maintain technical educational content that shares a consistent voice and meets the level of detail and technical accuracy expected of our documentation and educational resources.
+Our goal for these Technical Writing Guidelines is that they will assist Chainguard's employees, customers, and users with producing and maintain technical educational content that shares a consistent voice and meets the level of detail and technical accuracy expected of our documentation and educational resources.
 
 Our goal for these writing guidelines is that they provide a single source of truth for the most common questions that come up when drafting and revising technical educational resources. There is no singular “correct” approach to writing; our hope is that these practices and techniques will help you achieve a high level of clarity and teaching effectiveness.
 
@@ -60,7 +60,7 @@ All of Chainguard’s documentation, tutorials, and other educational resources 
 * Authentic developer voice that is welcoming and inclusive
 * Conversational but formal
 * Prioritizes objectivity
-* Avoids making value judgements (for example, “This tool is great!“)
+* Avoids making value judgments (for example, “This tool is great!“)
 * Can make substantiated recommendations Language
 * Use American English spellings
 * Clear language
