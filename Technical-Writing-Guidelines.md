@@ -280,7 +280,7 @@ The following should be in every page's front matter:
 
 * `draft`: If sent to `true`, the resource will be hidden from view when published to Academy. This should generally be set to `false`.
 * `tags`: The tags with which to associate the given resource. In general, there should be at least three tags on each resource. Also, tags should always be written in all caps.
-* `menu`: If set, Hugo adds the page to the given menu or menus. See the menus page for details.
+* `menu`: If set, Hugo adds the page to the given menu or menus.
 * `weight`: This is the "weight" of content pages in the lefthand nav, higher weights appear lower in lists.
 * `toc`: This should almost always be set to `true` - this will allow a table of contents to appear at the right side of the resource.
 
