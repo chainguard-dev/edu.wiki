@@ -1,5 +1,4 @@
-This word usage guide outlines specific how specific terms and phrases should be used and styled in content that appears on Chainguard's public-facing channels. Our goal in maintaining this guide is to help us achieve a consistent tone and voice across all of Chainguard's content.
-
+This word usage guide outlines how specific terms and phrases should be used and styled in content that appears on Chainguard's public-facing channels. Our goal in maintaining this guide is to help us achieve a consistent tone and voice across all of Chainguard's content.
 
 ### Terms List
 Any terms or phrases should be styled as they appear in this list. For example, the "c" in "Cosign" is capitalized; this means it should always be capitalized when referring to the container signing tool. Conversely, the "apk" entry specifies that it should never be capitalized; this includes at the beginning of a sentence or in a step title.
