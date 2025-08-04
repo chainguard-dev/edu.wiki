@@ -306,6 +306,8 @@ Our Academy resources adhere to a "friendly but formal" tone in our documentatio
 
 Generally, the sentence preceding a code block, command, or command output should end in a colon, rather than a period. We haven't always been consistent about this as a team, so if you are editing an older doc and see a period that could be replaced with a colon, do it!
 
+When it comes to bulleted lists, the stem sentence preceding the list should always end with a colon. The list items themselves can end with periods or with no punctuation, but this should be consistent for each item in a given list. They should not end with semicolons.
+
 
 ## Additional Tips and Strategies
 
