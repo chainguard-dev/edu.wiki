@@ -12,43 +12,43 @@ All of Chainguard’s documentation, tutorials, and other educational resources 
 
 * Explains why someone would find value in reading the given content
 * Communicates technical knowledge that is useful and relevant to users
-* Any assumptions regarding the reader’s technical level are communicated at the top to set expectations
+* Communicates any assumptions regarding the reader’s technical level at the top to set expectations
     * Ideally, we want to educate the broadest audience possible, but this is not always possible in practice
 * Well-scoped
     * Provides enough detail of information for a given topic
-    * Not overwhelming to read
-    * Complex topics should be broken down into accessible, digestible pieces
+    * Is not overwhelming to read
+    * Breaks down complex topics into accessible, digestible pieces
 * Encourages readers to put knowledge into practice
-    * Providing concrete examples and opportunities to “play” (through something like the terminal, for instance) helps with getting information to stick
+    * Provides concrete examples and opportunities to “play” (through something like the terminal, for instance) in order to improve the audience's retention of information
 * Provides guidance for further learning
-* Community-centric
+* Is community-centric
     * Supports open source
     * Supports developer collaboration
     * Supports growing the technical community
-* Should align with [Chainguard’s company values](https://wiki.inky.wtf/docs/company/values/)
+* Aligns with [Chainguard’s company values](https://www.chainguard.dev/about-us)
     * We are customer obsessed
     * We have a bias for intentional action 
-    * We don’t take ourselves too seriously (but we do serious work) 
+    * We do serious work, but don't take ourselves too seriously 
     * We trust each other and assume good intentions 
 
 
 ### Technical details
 
-* Correct, accurate, and without copy errors or bugs
+* Is correct, accurate, and without copy errors or bugs
 * Follows software security recommended practices
-* Up to date with the latest version, or tied to a specific version
+* Is up to date with the latest version, or tied to a specific version
 * Explains code thoroughly
     * Readers should not be asked to run commands or code that they do not fully understand
     * Links to further reading if not everything can be covered in one document
-* Compelling, realistic examples
+* Provides compelling, realistic examples
     * If possible, use concrete examples from open source projects
-* Avoid using placeholder names that are meaningless, like foo and bar
-* Code and writing is logically structured and helps the reader follow a procedure or understand a concept from beginning to end
-* Original and well researched
+* Avoid using placeholder names that are meaningless, like `foo` and `bar`
+* Is logically structured and helps the reader follow a procedure or understand a concept from beginning to end
+* Is original and well researched
     * Resources are original and not syndicated from elsewhere
-    * They can be syndicated elsewhere where Chainguard has the canonical link
-* When quoting a source, it is linked to
-* Plagiarized text is unacceptable
+    * However, they can be syndicated elsewhere where Chainguard has the canonical link
+* Links the source when a resource is quoted
+* Is not plagiarized
 * All written text is licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
     * Any future syndication must maintain the license
     * The license enables language translations
@@ -57,29 +57,29 @@ All of Chainguard’s documentation, tutorials, and other educational resources 
 
 ### Tone
 
-* Authentic developer voice that is welcoming and inclusive
-* Conversational but formal
+* Has an authentic developer voice that is welcoming and inclusive
+* Is conversational but formal
 * Prioritizes objectivity
 * Avoids making value judgments (for example, “This tool is great!“)
-* Can make substantiated recommendations Language
-* Use American English spellings
-* Clear language
-    * No idiomatic expressions
-    * Avoid jokes or puns that detract from the meaning or educational value of the resource (Note that there is more room for humor in content types like videos or presentations)
-    * Accessible to many readers
-    * Aim towards machine translatability
-* Grammatically correct
-* No errors in copy
-* Punctuation that helps with readability
+* Can make substantiated recommendations
+* Uses American English spellings
+* Uses clear language
+    * Does not use idiomatic expressions
+    * Avoids jokes or puns that detract from the meaning or educational value of the resource (there is more room for humor in content types like videos or presentations)
+    * Is accessible to many readers
+    * Aims towards machine translatability
+* Is grammatically correct
+* Has no errors in copy
+* Provides punctuation that helps with readability
 
 ### Inclusivity and Accessibility
 
 * Be mindful of readers who use accessibility tools
     * Avoid terms like “look,” “see,” and “view”. For example, you could use “this command will return output like the following” instead of “you’ll see the following output”
-    * Avoid directional language. Use terms like “following” and “previous” instead of “below” and “above”
-* Ensure that images always include descriptive alt text, and are descriptively named
-* Avoid colloquialisms and region-centric analogies
-    * Use inclusive language
+    * Avoids directional language. Use terms like “following” and “previous” instead of “below” and “above”
+* Ensures that images (photos, not Chainguard images) always include descriptive alt text, and are descriptively named
+* Avoids colloquialisms and region-centric analogies
+    * Uses inclusive language
     * Google’s developer documentation style guide has in-depth [guidelines on using inclusive language in a technical document](https://developers.google.com/style/inclusive-documentation)
 
 These principles guide authors to create conceptual articles, tutorials, and other learning resources that help our readers better understand how Chainguard’s products work.
