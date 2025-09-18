@@ -24,6 +24,7 @@ Any terms or phrases should be styled as they appear in this list. For example, 
 * log in - verb
 * log in to - not "login to" or "log into"
 * melange - never capitalized
+* multi-stage - not "multistage"
 * open source - noun
 * open-source - adjective
     * include a hyphen (as in "open-source") when used as an adjective
