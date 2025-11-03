@@ -96,6 +96,50 @@ Chainguard’s written documentation and resources should follow a consistent st
 
 [How to Use Chainguard Images](https://edu.chainguard.dev/chainguard/chainguard-images/how-to-use-chainguard-images/) is a great example of a procedural tutorial that follows this structure.
 
+## Front Matter
+
+Chainguard Academy runs as a static Hugo site. As such, each page of content on the site must begin with what's called [Hugo front matter](https://gohugo.io/content-management/front-matter/). Front matter allows you to add special metadata about a given page. 
+
+A typical front matter section looks like this:
+
+````
+```
+title: "How to Use Chainguard Images"
+linktitle: "How to Use"
+type: "article"
+description: "A primer on how to migrate to Chainguard Images"
+lead: "A primer on how to migrate to Chainguard Images"
+date: 2022-09-01T08:49:31+00:00
+lastmod: 2024-03-29T19:42:31+00:00
+draft: false
+tags: ["Chainguard Images", "Procedural", "Product"]
+images: []
+menu:
+  docs:
+	parent: "chainguard-images"
+weight: 020
+terminalImage: academy/chainguard-images:latest
+toc: true
+```
+````
+
+The following should be in every page's front matter:
+
+* `title`: The title of the given doc. The value should be in quotes and written in Title case.
+* `linktitle`: The "short title" of a given doc that appears in the left-hand navigation menu. If no linktitle is given, Hugo will default to using the full title in places where the linktitle would appear.
+* `type`: We only have one "[content type](https://gohugo.io/getting-started/glossary/#content-type)" defined for Chainguard Academy. This field should always be set to `article`.
+* `description`: A brief, one- or two-sentence description of the resource.
+* `date`: A timestamp showing the date of initial publication.
+* `lastmod`: A timestamp of the most recent edit to the page.
+
+> **Note**: You should only update the `lastmod` field of a resource's front matter when it has been fully reviewed and tech tested. Otherwise, it can mess with our automated maintenance reporting.
+
+* `draft`: If sent to `true`, the resource will be hidden from view when published to Academy. This should generally be set to `false`.
+* `tags`: The tags with which to associate the given resource. In general, there should be at least three tags on each resource. Also, tags should always be written in all caps.
+* `menu`: If set, Hugo adds the page to the given menu or menus.
+* `weight`: This is the "weight" of content pages in the lefthand nav, higher weights appear lower in lists.
+* `toc`: This should almost always be set to `true` - this will allow a table of contents to appear at the right side of the resource.
+
 
 ## Code snippets in written resources
 
@@ -105,25 +149,99 @@ We prefer code that we expect readers to execute to be written in blocks so that
 
 For example, if we were to explain the “Hello, World!” program in Python, we may do so in a way similar to the following:
 
-```
+````
 We will be creating a small “Hello, World!” program in Python. Here, we will be using the `print()` function to output a string that we pass onto our screen. We’ll be passing the string `'Hello, World!'`, which we can tell is a string by the single quotes on either side of it. If you prefer, in Python you can use double quotes (`"`) instead.
 
 Type the following in your Python interpreter:
 
----sh
+```sh
 print('Hello, World!')
----
+```
 
 Once you press `ENTER` to run the program, you’ll receive the following output:
 
----
+```
 Hello, World!
----
-
-At this point, the program was executed and you received the output expected from the `print()` statement. You can continue to practice by passing other strings to the function.
 ```
 
+At this point, the program was executed and you received the output expected from the `print()` statement. You can continue to practice by passing other strings to the function.
+````
+
 In this sample, the `print()` function is briefly explained as well as the concept of the string data type. It presents the full code snippet that the writer expects the reader to run, and also provides the expected output so that the reader can ensure that they executed the code correctly. Finally, there is a concluding sentence that explains what has happened and what the reader may like to do next given their new knowledge of this command.
+
+
+## Code Blocks and Labels
+
+The site uses Hugo's Goldmark markdown parser with custom rendering for code blocks. Code blocks support syntax highlighting and optional labels.
+
+### Basic Syntax
+
+Standard markdown fenced code blocks with language specification:
+
+````
+```python
+print("This code block's label will render as 'Python' with syntax highlighting for Python.")
+```
+````
+
+You can also leave code blocks unlabeled:
+
+````
+```
+This code block will not render with a label.
+```
+````
+
+### Code Block Attributes
+
+Code blocks support two optional attributes:
+
+Title Attribute - Displays a label above the code block (e.g., filename or descriptor):
+
+````
+```python {title="hello.py"}
+print("Hello, World!")
+```
+````
+
+Caption Attribute - Displays explanatory text below the code block:
+
+````
+```yaml {caption="Example configuration for production environments"}
+apiVersion: v1
+kind: Service
+```
+````
+
+### Language Label Normalization
+
+The site automatically normalizes language labels for consistent display:
+
+- Shell variants (bash, sh, shell) → display as "Shell"
+    - This is preferred to labels like `Bash`, as `Shell` is more generic and therefore more broadly applicable.
+- YAML variants (yaml, yml) → display as "YAML"
+- SQL variants (sql, mysql, postgresql, mariadb, postgres) → display as "SQL"
+- Other languages → Capitalized (e.g., python → "Python", json → "JSON")
+
+### Automatic Features
+
+Code blocks automatically include:
+
+- Copy button - Appears in the top-right corner with tooltip
+- Language indicator - Shows normalized language name
+- Expand/collapse - Automatically added for code blocks exceeding 25 lines
+- Syntax highlighting - Uses Dracula theme with Highlight.js
+
+### Accessibility
+
+Code blocks are rendered with semantic HTML including:
+- aria-labelledby attributes linking titles to code blocks
+- Unique IDs generated from title attributes
+- data-language and data-lang attributes for programmatic access
+
+### Supported Languages
+
+Syntax highlighting is available for: JavaScript, JSON, Bash, Shell, TOML, INI, YAML, Markdown, PHP, Python, and Go.
 
 
 ## Creating and editing files
@@ -159,17 +277,18 @@ In the first line of this example, the `cat` command redirects all of the remain
 
 With that said, if a procedure requires you to use a text editor to change an existing file, we default to using `nano` in examples due to its wide install base and beginner-friendly interface.
 
-```
+````
 Edit the `sample-policy.yaml` file with your preferred text editor. This example uses `nano`.
 
----sh
+```sh
 nano sample-policy.yaml
----
-
-After making your changes, save and close the file. If you used `nano` to edit the file, do so by pressing `CTRL + O` and then `CTRL + X`. 
 ```
 
+After making your changes, save and close the file. If you used `nano` to edit the file, do so by pressing `CTRL + O` and then `CTRL + X`. 
+````
+
 Notice that this example doesn’t tell the reader to use `nano` directly. Instead, it presents the text editor as a valid option. It also provides clear instructions for how to save and close a file after editing it with `nano`, which is crucial information for readers who aren’t already familiar with the tool.
+
 
 ## Video Transcript Timestamps
 
@@ -239,50 +358,6 @@ H2s should follow the Title case, meaning every word other than minor words (suc
 H3s should follow the Sentence case, meaning that only the first word is capitalized.
 
 Although we do make certain exceptions, please avoid using H4s. We never use H1s or anything smaller than an H4. 
-
-## Front Matter
-
-Chainguard Academy runs as a static Hugo site. As such, each page of content on the site must begin with what's called [Hugo front matter](https://gohugo.io/content-management/front-matter/). Front matter allows you to add special metadata about a given page. 
-
-A typical front matter section looks like this:
-
-```
----
-title: "How to Use Chainguard Images"
-linktitle: "How to Use"
-type: "article"
-description: "A primer on how to migrate to Chainguard Images"
-lead: "A primer on how to migrate to Chainguard Images"
-date: 2022-09-01T08:49:31+00:00
-lastmod: 2024-03-29T19:42:31+00:00
-draft: false
-tags: ["Chainguard Images", "Procedural", "Product"]
-images: []
-menu:
-  docs:
-	parent: "chainguard-images"
-weight: 020
-terminalImage: academy/chainguard-images:latest
-toc: true
----
-```
-
-The following should be in every page's front matter:
-
-* `title`: The title of the given doc. The value should be in quotes and written in Title case.
-* `linktitle`: The "short title" of a given doc that appears in the left-hand navigation menu. If no linktitle is given, Hugo will default to using the full title in places where the linktitle would appear.
-* `type`: We only have one "[content type](https://gohugo.io/getting-started/glossary/#content-type)" defined for Chainguard Academy. This field should always be set to `article`.
-* `description`: A brief, one- or two-sentence description of the resource.
-* `date`: A timestamp showing the date of initial publication.
-* `lastmod`: A timestamp of the most recent edit to the page.
-
-> **Note**: You should only update the `lastmod` field of a resource's front matter when it has been fully reviewed and tech tested. Otherwise, it can mess with our automated maintenance reporting.
-
-* `draft`: If sent to `true`, the resource will be hidden from view when published to Academy. This should generally be set to `false`.
-* `tags`: The tags with which to associate the given resource. In general, there should be at least three tags on each resource. Also, tags should always be written in all caps.
-* `menu`: If set, Hugo adds the page to the given menu or menus.
-* `weight`: This is the "weight" of content pages in the lefthand nav, higher weights appear lower in lists.
-* `toc`: This should almost always be set to `true` - this will allow a table of contents to appear at the right side of the resource.
 
 
 ## Organizing Resources
