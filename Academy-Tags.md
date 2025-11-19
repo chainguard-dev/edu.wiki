@@ -36,6 +36,7 @@ When applying tags, please make sure they conform to the working tag list below 
 * Cosign
 * CVE
 * Enforce
+* FIPS
 * Fulcio
 * Chainguard Images
 * melange
@@ -47,6 +48,7 @@ When applying tags, please make sure they conform to the working tag list below 
 * SBOM
 * Sigstore
 * SLSA
+* TLS
 * VEX
 * Wolfi
 
