@@ -35,7 +35,6 @@ When applying tags, please make sure they conform to the working tag list below 
 * chainctl
 * Cosign
 * CVE
-* Enforce
 * FIPS
 * Fulcio
 * Chainguard Images
@@ -64,3 +63,5 @@ When applying tags, please make sure they conform to the working tag list below 
 * Troubleshooting
 * Video
 * Workshop Kit
+
+You can use tags other than the ones listed here, but any tags you add should be brief and relevant to more than just one doc.
