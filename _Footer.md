@@ -2,7 +2,7 @@
 
 ## Academy wiki resources
 
-* [Style Guide](https://github.com/chainguard-dev/edu/wiki/Technical-Writing-Guidelines)
+* [Style Guide](https://github.com/chainguard-dev/edu/wiki/Style-Guide)
 * [Docs Philosophy](https://github.com/chainguard-dev/edu/wiki/Docs-Philosophy)
 * [Working with Hugo](https://github.com/chainguard-dev/edu/wiki/Working-with-Hugo)
 * [Video Transcripts](https://github.com/chainguard-dev/edu/wiki/Video-Transcripts)
