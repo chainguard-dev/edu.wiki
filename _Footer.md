@@ -1,8 +1,11 @@
 * [Chainguard Academy](https://edu.chainguard.dev/)
 
-## Style Guide resources
+## Academy wiki resources
 
-* [Technical Writing Guidelines](https://github.com/chainguard-dev/edu/wiki/Technical-Writing-Guidelines)
+* [Style Guide](https://github.com/chainguard-dev/edu/wiki/Technical-Writing-Guidelines)
+* [Docs Philosophy](https://github.com/chainguard-dev/edu/wiki/Docs-Philosophy)
+* [Working with Hugo](https://github.com/chainguard-dev/edu/wiki/Working-with-Hugo)
+* [Video Transcripts](https://github.com/chainguard-dev/edu/wiki/Video-Transcripts)
 * [Word Usage Guide](https://github.com/chainguard-dev/edu/wiki/Word-Usage-Guide)
 * [Academy Tags](https://github.com/chainguard-dev/edu/wiki/Academy-Tags)
 * [Resource Types](https://github.com/chainguard-dev/edu/wiki/Resource-Types)
