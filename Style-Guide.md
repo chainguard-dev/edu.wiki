@@ -1,11 +1,9 @@
-## Style Guide
-
 Chainguard's Documentation team follows the [Google developer documentation style guide](https://developers.google.com/style) in our written resources.
 
 There are, however, a number of exceptions where we've elected to deviate from Google's style guide. Most of these cases relate to how we render code blocks in our documentation, and these are outlined in the following sections. The other pages in this wiki highlight other exceptions, as well as specific instructions and policies relating to the Chainguard Academy platform.
 
 
-### Code snippets in written resources
+## Code snippets in written resources
 
 Our documentation involves many code examples throughout learning resources. While we may need to make some assumptions of readers’ knowledge at times, it is important to explain code relevant to the tasks within a given tutorial as much as possible. We do not want to encourage readers to run code that they do not understand well.
 
@@ -38,11 +36,11 @@ Note that you should never end a section of a tutorial with a code block. There 
 Additionally, before publishing or submitting a draft for review, always run through each command within the tutorial in order to ensure that everything works as written
 
 
-### Code Blocks and Labels
+## Code Blocks and Labels
 
 The site uses Hugo's Goldmark markdown parser with custom rendering for code blocks. Code blocks support syntax highlighting and optional labels.
 
-#### Basic Syntax
+### Basic Syntax
 
 Standard markdown fenced code blocks with language specification:
 
@@ -60,7 +58,7 @@ This code block will not render with a label.
 ```
 ````
 
-#### Code Block Attributes
+### Code Block Attributes
 
 Code blocks support two optional attributes:
 
@@ -81,7 +79,7 @@ kind: Service
 ```
 ````
 
-#### Language Label Normalization
+### Language Label Normalization
 
 The site automatically normalizes language labels for consistent display:
 
@@ -91,7 +89,7 @@ The site automatically normalizes language labels for consistent display:
 - SQL variants (sql, mysql, postgresql, mariadb, postgres) → display as "SQL"
 - Other languages → Capitalized (e.g., python → "Python", json → "JSON")
 
-#### Automatic Features
+### Automatic Features
 
 Code blocks automatically include:
 
@@ -100,19 +98,19 @@ Code blocks automatically include:
 - Expand/collapse - Automatically added for code blocks exceeding 25 lines
 - Syntax highlighting - Uses Dracula theme with Highlight.js
 
-#### Accessibility
+### Accessibility
 
 Code blocks are rendered with semantic HTML including:
 - aria-labelledby attributes linking titles to code blocks
 - Unique IDs generated from title attributes
 - data-language and data-lang attributes for programmatic access
 
-#### Supported Languages
+### Supported Languages
 
 Syntax highlighting is available for: JavaScript, JSON, Bash, Shell, TOML, INI, YAML, Markdown, PHP, Python, and Go.
 
 
-### Creating and editing files
+## Creating and editing files
 
 We prefer our documentation to be declarative, meaning that readers can follow a given procedure or instruction by copying and pasting the given commands and keeping interaction with the command line to a minimum.
 
