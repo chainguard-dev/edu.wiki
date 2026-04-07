@@ -1,5 +1,3 @@
-# Adding icons to a page
-
 This site has [Bootstrap Icons](https://icons.getbootstrap.com/) available sitewide. Bootstrap Icons is an open-source icon library with over 2,000 icons covering common UI needs.
 
 ## Finding an icon
