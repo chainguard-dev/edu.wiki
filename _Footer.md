@@ -10,7 +10,7 @@
 * [Academy Tags](https://github.com/chainguard-dev/edu/wiki/Academy-Tags)
 * [Resource Types](https://github.com/chainguard-dev/edu/wiki/Resource-Types)
 * [Titles and LinkTitles](https://github.com/chainguard-dev/edu/wiki/Titles-and-LinkTitles)
-* [Icons](https://github.com/chainguard-dev/edu/wiki/Icons-in-Academy-Content)
+* [Icons](https://github.com/chainguard-dev/edu/wiki/Adding-icons-to-a-page)
 * [SEO Checklist](https://github.com/chainguard-dev/edu/wiki/SEO-Checklist)
 * [Redirects](https://github.com/chainguard-dev/edu/wiki/redirects)
 * [Peer Reviews](https://github.com/chainguard-dev/edu/wiki/Peer-Reviews)
