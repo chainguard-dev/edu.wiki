@@ -57,3 +57,38 @@ Meanwhile, procedural tutorials should start with a verb:
 * To keep a linkTitle's length to a minimum, avoid using gerunds and instead use the present tense of the active verb
     * This is not a strict rule. For example, a linkTitle like "Understanding Widgets" would not be improved by shortening it to "Understand Widgets."
 * It can get repetitive for the same word or phrase to appear in numerous linkTitles. Even specifying "Chainguard" in multiple linkTitles in the same section can feel redundant.
+* Use `FAQ` (not `FAQs`) as a standard linkTitle for FAQ pages.
+
+
+## Identifiers
+
+Hugo assigns each menu entry an **identifier** to uniquely distinguish it within the `docs` menu. When no identifier is set explicitly, Hugo derives one from the page's `linktitle` (or `title` if `linktitle` is absent).
+
+This causes a build warning whenever two pages share the same derived identifier:
+
+```
+WARN "path/to/file.md:1:1": duplicate menu entry with identifier "FAQ" in menu "docs"
+```
+
+### When to set an identifier
+
+Set `identifier` in `menu.docs` whenever a page's `linktitle` is a generic term that another page — now or in the future — might share. Common examples: `FAQ`, `Overview`, `Build configuration`, `Global configuration`.
+
+The identifier must be unique across the **entire** `docs` menu, not just within a parent section.
+
+### Naming convention
+
+Use title case and prefix with the product or section name to make the value self-documenting:
+
+```yaml
+menu:
+  docs:
+    parent: "python"
+    identifier: "Python Build Configuration"
+```
+
+Existing examples in the codebase: `Chainguard Images FAQ`, `Java Global Configuration`, `Octo STS Overview`.
+
+### Rule of thumb
+
+If you're adding a page whose `linktitle` is a common noun or generic phrase, set `identifier` on that page **and** on any other pages under different parents that share the same `linktitle`. Setting it only on the duplicates that triggered the warning is fragile — Hugo's file processing order determines which entry "wins," and that order can change.
