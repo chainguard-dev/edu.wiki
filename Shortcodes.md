@@ -166,36 +166,62 @@ Embeds an OpenAPI specification viewer (Scalar UI) styled to fit Chainguard Acad
 
 ### tabs
 
-Container for one or more `tab` shortcodes. Renders a horizontal tab strip.
+Container for one or more `tab` shortcodes. Renders a horizontal tab strip with a single panel visible at a time. Use it for parallel *alternatives* — several ways to accomplish the same thing — rather than for sequential steps.
 
 **Parameters**
 
-| Name | Required | Description |
-| --- | --- | --- |
-| (inner) | yes | One or more nested `{{< tab >}}` calls. |
+| Name | Required | Default | Description |
+| --- | --- | --- | --- |
+| `label` | no | — | Accessible name for the tab strip, applied as `aria-label` on the `role="tablist"` element. Without it, a screen reader announces the strip with no indication of what the tabs select between. Set it on every group, and especially when one page has more than one. |
+| (inner) | yes | — | One or more nested `tab` calls. |
 
 **Example**
 
+````
+{{< tabs label="Ways to add a package with Custom Assembly" >}}
+
+{{% tab title="Console" %}}
+
+1. Click **Customize image**, then select the packages to add.
+2. Click **Apply changes**.
+
+{{% /tab %}}
+
+{{% tab title="chainctl, interactively" %}}
+
+```shell
+chainctl images repos build edit --repo $CONTAINER
 ```
-{{< tabs >}}
-{{< tab url="#overview" title="Overview" active="true" >}}
-{{< tab url="#install" title="Install" >}}
+
+{{% /tab %}}
+
 {{< /tabs >}}
-```
+````
+
+**Three things to know before using tabs**
+
+* **Call `tab` as a container, with the `{{%` and `%}}` delimiters.** The percent form renders the panel's inner content as Markdown, so numbered lists and fenced code blocks work inside a panel. Omitting the closing `{{% /tab %}}` fails the build with `shortcode "tab" must be closed or self-closed`. Self-closing it (`{{< tab title="X" />}}`) builds, but produces an empty panel.
+* **Tab state is not addressable.** Panel IDs are generated in JavaScript at page load, and nothing reads the URL fragment, so there is no way to link to an individual tab. Avoid tabs in a section that support macros, Kapa answers, or other pages link into. Converting `###` subheadings into tabs also deletes their anchors, so grep `content/` and `layouts/` for inbound links to those slugs first.
+* **Tabs shorten the table of contents.** Tab titles are not headings, so they do not appear in the page contents. That is usually the point, but the reader loses the at-a-glance list of options unless something else on the page — a lead-in sentence or a comparison table — provides one.
+
+**Verifying a tab group**
+
+Switching is JavaScript, so a clean build does not prove a group works. Load the page and confirm that exactly one panel is visible, that clicking each tab moves the `hidden` attribute to the other panels, and that the left and right arrow keys move between tabs.
 
 ---
 
 ### tab
 
-Single tab item. Only valid as a child of `tabs`.
+A single tab panel. Only valid as a child of `tabs`. Always call it as a container using the `{{%` and `%}}` delimiters, so that its content renders as Markdown.
 
 **Parameters**
 
-| Name | Required | Description |
-| --- | --- | --- |
-| `url` | yes | Hyperlink target. |
-| `title` | yes | Display text. |
-| `active` | no | If set to any truthy value, marks the tab as active. |
+| Name | Required | Default | Description |
+| --- | --- | --- | --- |
+| `title` | yes | — | Display text for the tab button. Rendered as plain text, so Markdown in the title appears literally: write `chainctl, interactively`, not the same string wrapped in backticks. |
+| (inner) | yes | — | The panel's Markdown content. |
+
+The first `tab` in a group is the one shown on load. There is no parameter to choose a different one.
 
 See `tabs` above for the full example.
 
