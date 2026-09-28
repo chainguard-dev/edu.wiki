@@ -26,8 +26,8 @@ toc: true
 
 The following should be in every page's front matter:
 
-* `title`: The title of the given doc. The value should be in quotes and written in Title case.
-* `linktitle`: The "short title" of a given doc that appears in the left-hand navigation menu. If no linktitle is given, Hugo will default to using the full title in places where the linktitle would appear.
+* `title`: The title of the given doc. The value should be in quotes and written in sentence case — capitalize the first word and any proper nouns, and nothing else. See [Titles, LinkTitles, and Identifiers](https://github.com/chainguard-dev/edu/wiki/Titles,-LinkTitles,-and-Identifiers).
+* `linktitle`: The "short title" of a given doc that appears in the left-hand navigation menu, also in sentence case. If no linktitle is given, Hugo will default to using the full title in places where the linktitle would appear.
 * `type`: We only have one "[content type](https://gohugo.io/getting-started/glossary/#content-type)" defined for Chainguard Academy. This field should always be set to `article`.
 * `description`: A brief, one- or two-sentence description of the resource.
 * `date`: A timestamp showing the date of initial publication.
