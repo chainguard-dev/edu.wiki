@@ -9,10 +9,12 @@ Currently, tags are based on:
 To add tags to a piece of content, add the following line to the file’s front matter:
 
 ```
-tags: ["TAG1", TAG2", etc]
+tags: ["Tag1", "Tag2", etc]
 ```
 
-This line should appear between the draft line and the images line in the front matter. Make sure your tags are in all uppercase.
+This line should appear between the draft line and the images line in the front matter.
+
+Write tags in Title Case, keep acronyms uppercase, and leave version numbers as they are. Use four or five tags at most.
 
 For example:
 
@@ -20,48 +22,20 @@ For example:
 ...
 
 draft: false
-tags: ["IMAGES", "OVERVIEW", "PRODUCT"]
+tags: ["Chainguard Containers", "Overview", "Product"]
 images: []
 menu:
 ...
 ```
 
-When applying tags, please make sure they conform to the working tag list below so that the tagging logic is consistent. If you’d like to add a new tag or suggest a tag revision, please [create an issue](https://github.com/chainguard-dev/edu/issues/new?template=feature_request.md) describing your justification for the change on this repository.
+When applying tags, please make sure they conform to the approved taxonomy so that the tagging logic is consistent. If you’d like to add a new tag or suggest a tag revision, please [create an issue](https://github.com/chainguard-dev/edu/issues/new?template=feature_request.md) describing your justification for the change on this repository.
 
 ## Tags Working List
 
-### Topics
-* apko
-* chainctl
-* Cosign
-* CVE
-* FIPS
-* Fulcio
-* Chainguard Images
-* melange
-* OCI
-* Policy
-* policy-controller
-* Product
-* Rekor
-* SBOM
-* Sigstore
-* SLSA
-* TLS
-* VEX
-* Wolfi
+The approved taxonomy lives in the repository, at [TAG_GUIDELINES.md](https://github.com/chainguard-dev/edu/blob/main/TAG_GUIDELINES.md), and a pre-commit check reads from it. Use that list rather than a copy here, which is how this page came to recommend tags the check now warns about.
 
-### Type
-* Cheat Sheet
-* Comic
-* Conceptual
-* FAQ
-* Interactive
-* Overview
-* Procedural
-* Reference
-* Troubleshooting
-* Video
-* Workshop Kit
+The check is advisory: it warns and never blocks. It flags a tag outside the approved list, more than five tags on a page, and an all-caps tag that is not a known acronym.
 
-You can use tags other than the ones listed here, but any tags you add should be brief and relevant to more than just one doc.
+A few tags this page used to list are not in the approved taxonomy, so expect a warning if you use them: FIPS, Policy, policy-controller, Sigstore, TLS, Cheat Sheet, Comic, Interactive, and Workshop Kit, which is now Workshop. "Chainguard Images" is now **Chainguard Containers**.
+
+You can use tags other than the approved ones, but any tag you add should be brief and relevant to more than just one doc.

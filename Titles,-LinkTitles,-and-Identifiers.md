@@ -25,7 +25,7 @@ A more goal-oriented and user-centric title might be something like "Implement D
     * "Verb X with Y"
     * "Verbing X with Y"
     * "How to Verb X with Y"
-* Conceptual and Reference articles don't need to be imperative. For example, ["Overview of Chainguard Images"](https://edu.chainguard.dev/chainguard/chainguard-images/overview/) is clear enough for readers to understand what the article covers.
+* Conceptual and Reference articles don't need to be imperative. For example, ["Overview of Chainguard Containers"](https://edu.chainguard.dev/chainguard/containers/overview/) is clear enough for readers to understand what the article covers.
    * That said, you can still use titles like "Understanding Widgets" for conceptual articles if you so choose.
 
 
@@ -46,7 +46,7 @@ If it makes sense, these kinds of resources can also use linkTitles that are for
 
 Meanwhile, procedural tutorials should start with a verb:
 
-* Using Chainguard Images
+* Using Chainguard Containers
 * Retrieve an Image's SBOM
 * Compare Images with chainctl
 
@@ -87,7 +87,7 @@ menu:
     identifier: "Python Build Configuration"
 ```
 
-Existing examples in the codebase: `Chainguard Images FAQ`, `Java Global Configuration`, `Octo STS Overview`.
+Existing examples in the codebase: `Chainguard Containers FAQs`, `Java Global Configuration`, `Octo STS Overview`.
 
 ### Rule of thumb
 

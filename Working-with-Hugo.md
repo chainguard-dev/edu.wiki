@@ -6,21 +6,20 @@ A typical front matter section looks like this:
 
 ````
 ---
-title: "How to Use Chainguard Images"
-linktitle: "How to Use"
+title: "How to port a sample application to Chainguard Containers"
+linktitle: "Porting an application"
 type: "article"
-description: "A primer on how to migrate to Chainguard Images"
-lead: "A primer on how to migrate to Chainguard Images"
+description: "A primer on how to migrate to Chainguard Containers"
+lead: "A primer on how to migrate to Chainguard Containers"
 date: 2022-09-01T08:49:31+00:00
 lastmod: 2024-03-29T19:42:31+00:00
 draft: false
-tags: ["Chainguard Images", "Procedural", "Product"]
+tags: ["Chainguard Containers", "Procedural", "Migration"]
 images: []
 menu:
   docs:
-	parent: "chainguard-images"
+	parent: "getting-started"
 weight: 20
-terminalImage: academy/chainguard-images:latest
 toc: true
 ---
 ````
@@ -37,7 +36,7 @@ The following should be in every page's front matter:
 > **Note**: You should only update the `lastmod` field of a resource's front matter when it has been fully reviewed and tech tested. Otherwise, it can mess with our automated maintenance reporting.
 
 * `draft`: If sent to `true`, the resource will be hidden from view when published to Academy. This should generally be set to `false`.
-* `tags`: The tags with which to associate the given resource. In general, there should be at least three tags on each resource. Also, tags should always be written in all caps.
+* `tags`: The tags with which to associate the given resource. Use four or five at most, and choose them from the approved taxonomy in [TAG_GUIDELINES.md](https://github.com/chainguard-dev/edu/blob/main/TAG_GUIDELINES.md). Write tags in Title Case, keeping acronyms uppercase and version numbers as they are: `tags: ["Chainguard Containers", "FAQ", "PCI DSS 4.0"]`. A pre-commit check warns about tags outside the approved list, more than five tags, and all-caps tags that are not acronyms.
 * `menu`: If set, Hugo adds the page to the given menu or menus.
 * `weight`: This is the "weight" of content pages in the lefthand nav, higher weights appear lower in lists. Write it as a plain decimal, never with a leading zero. See [Page weights](#page-weights).
 * `toc`: This should almost always be set to `true` - this will allow a table of contents to appear at the right side of the resource.
@@ -49,7 +48,7 @@ Chainguard Academy resources are organized based on their location within the Hu
 
 You can organize resources within the same bucket by assigning them a `weight` value in the Hugo front matter. Docs with higher weights will appear lower in, say, the left-hand navigation menu.
 
-It often makes sense to organize docs in Alphabetical order (as in the case of our [Vulnerability Comparison docs](https://edu.chainguard.dev/chainguard/chainguard-images/vuln-comparison/)) but other times we may want to sort docs for different purposes. For example, docs in the [Working with Images](https://edu.chainguard.dev/chainguard/chainguard-images/working-with-images/) bucket are sorted by what we think readers will want to know first.
+It often makes sense to organize docs in Alphabetical order (as in the case of our [Compatibility guides](https://edu.chainguard.dev/chainguard/containers/migration/compatibility/)) but other times we may want to sort docs for different purposes. For example, docs in the [Using and deploying](https://edu.chainguard.dev/chainguard/containers/using-and-deploying/) bucket are sorted by what we think readers will want to know first.
 
 ### Page weights
 
