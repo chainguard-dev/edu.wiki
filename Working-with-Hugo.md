@@ -19,7 +19,7 @@ images: []
 menu:
   docs:
 	parent: "chainguard-images"
-weight: 020
+weight: 20
 terminalImage: academy/chainguard-images:latest
 toc: true
 ---
@@ -39,7 +39,7 @@ The following should be in every page's front matter:
 * `draft`: If sent to `true`, the resource will be hidden from view when published to Academy. This should generally be set to `false`.
 * `tags`: The tags with which to associate the given resource. In general, there should be at least three tags on each resource. Also, tags should always be written in all caps.
 * `menu`: If set, Hugo adds the page to the given menu or menus.
-* `weight`: This is the "weight" of content pages in the lefthand nav, higher weights appear lower in lists.
+* `weight`: This is the "weight" of content pages in the lefthand nav, higher weights appear lower in lists. Write it as a plain decimal, never with a leading zero. See [Page weights](#page-weights).
 * `toc`: This should almost always be set to `true` - this will allow a table of contents to appear at the right side of the resource.
 
 
@@ -50,3 +50,17 @@ Chainguard Academy resources are organized based on their location within the Hu
 You can organize resources within the same bucket by assigning them a `weight` value in the Hugo front matter. Docs with higher weights will appear lower in, say, the left-hand navigation menu.
 
 It often makes sense to organize docs in Alphabetical order (as in the case of our [Vulnerability Comparison docs](https://edu.chainguard.dev/chainguard/chainguard-images/vuln-comparison/)) but other times we may want to sort docs for different purposes. For example, docs in the [Working with Images](https://edu.chainguard.dev/chainguard/chainguard-images/working-with-images/) bucket are sorted by what we think readers will want to know first.
+
+### Page weights
+
+Write a weight as a plain decimal, never with a leading zero:
+
+```
+weight: 30
+```
+
+A leading zero changes the value Hugo sorts on. YAML reads `010` as octal, so that page sorts as 8 rather than 10. A leading-zero weight containing an 8 or a 9 is not valid octal at all, so YAML reads it as a string, Hugo treats the page as unweighted, and the page drops to the bottom of its section. A pre-commit check rejects leading zeros, so a commit that introduces one fails before it lands.
+
+Weights across the site step by tens, which leaves room to insert a page between two neighbors. To place a new page, read the weights of the pages around it and pick a value between them. Two pages can share a weight; the more recent one sorts first.
+
+A page's weight positions it among its siblings only. The weight in a section's `_index.md` positions that whole section within its parent, so a section and the pages inside it are numbered independently.

@@ -16,7 +16,7 @@
                 * date and lastmod: Dates of initial publication and latest modification.
                     * Always update lastmod when you edit an existing doc!
                 * tags: avoid making new tags, choose from this list 
-                * weight: This is the "weight" of content pages in the lefthand nav, higher weights appear lower in lists
+                * weight: This is the "weight" of content pages in the lefthand nav, higher weights appear lower in lists. Write it as a plain decimal, never with a leading zero — see [Page weights](https://github.com/chainguard-dev/edu/wiki/Working-with-Hugo#page-weights)
         * Sign your commit!
         * Submit a PR in https://github.com/chainguard-dev/edu 
             * PR comment should be descriptive
