@@ -7,7 +7,7 @@ Our goal in maintaining this guide is to help us achieve a consistent tone and v
 
 Any terms or phrases should be styled as they appear in this list. For example, the "c" in "Cosign" is capitalized; this means it should always be capitalized when referring to the container signing tool. Conversely, the "apk" entry specifies that it should never be capitalized; this includes at the beginning of a sentence or in a step title.
 
-* apk - never capitalized
+* apk - never capitalized, except in a product name like Private APK Repositories
 * apko - never capitalized
 * Chainguard
 * Chainguard Containers - The product is no longer called "Chainguard Images." When speaking about images generally, prioritize calling them "container images," but just "images" is fine "container images" gets too awkward or repetitve.
