@@ -1,4 +1,4 @@
-Google's developer documentation style guide includes a [Word List](https://developers.google.com/style/word-list) page that specifies how certain words and phrases ought to be used and styled in documentation. However, it is not all-encompassing and there are a number of words and phrases that appear frequently in Chainguard's documentation that aren't specified in the style guide.
+Google's developer documentation style guide includes a [Word List](https://developers.google.com/style/word-list) page that specifies how certain words and phrases ought to be used and styled in documentation. However, it is not all-encompassing and there are a number of words and phrases that appear frequently in Chainguard's documentation that aren't specified in the style guide, but includes an exception for within a product name.
 
 Our goal in maintaining this guide is to help us achieve a consistent tone and voice across all of Chainguard's content.
 
