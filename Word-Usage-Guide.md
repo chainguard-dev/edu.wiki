@@ -1,11 +1,11 @@
-Google's developer documentation style guide includes a [Word List](https://developers.google.com/style/word-list) page that specifies how certain words and phrases ought to be used and styled in documentation. However, it is not all-encompassing and there are a number of words and phrases that appear frequently in Chainguard's documentation that aren't specified in the style guide, but includes an exception for within a product name.
+Google's developer documentation style guide includes a [Word List](https://developers.google.com/style/word-list) page that specifies how certain words and phrases ought to be used and styled in documentation. However, it is not all-encompassing and there are a number of words and phrases that appear frequently in Chainguard's documentation that aren't specified in the style guide.
 
 Our goal in maintaining this guide is to help us achieve a consistent tone and voice across all of Chainguard's content.
 
 
 ## Terms List
 
-Any terms or phrases should be styled as they appear in this list. For example, the "c" in "Cosign" is capitalized; this means it should always be capitalized when referring to the container signing tool. Conversely, the "apk" entry specifies that it should never be capitalized; this includes at the beginning of a sentence or in a step title.
+Any terms or phrases should be styled as they appear in this list. For example, the "c" in "Cosign" is capitalized; this means it should always be capitalized when referring to the container signing tool. Conversely, the "apk" entry specifies that it should never be capitalized, including at the beginning of a sentence or in a step title. The one exception is a product name, such as Private APK Repositories.
 
 * apk - never capitalized, except in a product name like Private APK Repositories
 * apko - never capitalized
