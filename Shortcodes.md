@@ -16,7 +16,8 @@ Use the bare form for attribute-only shortcodes; use the paired form only when t
 
 1. Create `layouts/shortcodes/<name>.html`.
 2. Read parameters with `{{ .Get "name" }}` for named arguments, `{{ .Get 0 }}` for positional arguments, or `{{ .Inner }}` for wrapped content.
-3. Call the shortcode from any file in `content/`.
+3. Create `layouts/shortcodes/<name>.md`, which renders the shortcode in the agent-facing Markdown copy of each page (`index.md`). Emit plain Markdown, or nothing for a decorative shortcode such as `icon`. Without this file, Hugo falls back to the `.html` template, and its HTML lands in the Markdown copy.
+4. Call the shortcode from any file in `content/`.
 
 If your template uses `.Inner`, callers must close the tag (paired or self-closing). If it does not, the bare form works.
 
@@ -180,27 +181,27 @@ Container for one or more `tab` shortcodes. Renders a horizontal tab strip with 
 ````
 {{< tabs label="Ways to add a package with Custom Assembly" >}}
 
-{{% tab title="Console" %}}
+{{< tab title="Console" >}}
 
 1. Click **Customize image**, then select the packages to add.
 2. Click **Apply changes**.
 
-{{% /tab %}}
+{{< /tab >}}
 
-{{% tab title="chainctl, interactively" %}}
+{{< tab title="chainctl, interactively" >}}
 
 ```shell
 chainctl images repos build edit --repo $CONTAINER
 ```
 
-{{% /tab %}}
+{{< /tab >}}
 
 {{< /tabs >}}
 ````
 
 **Three things to know before using tabs**
 
-* **Call `tab` as a container, with the `{{%` and `%}}` delimiters.** The percent form renders the panel's inner content as Markdown, so numbered lists and fenced code blocks work inside a panel. Omitting the closing `{{% /tab %}}` fails the build with `shortcode "tab" must be closed or self-closed`. Self-closing it (`{{< tab title="X" />}}`) builds, but produces an empty panel.
+* **Call `tab` as a container, with the `{{<` and `>}}` delimiters.** The `tab` shortcode renders its inner content as Markdown itself, so numbered lists and fenced code blocks work inside a panel. Don't use the `{{%` and `%}}` delimiters: Hugo renders a percent-form shortcode nested in another shortcode to HTML before its template runs, so the page's agent-facing Markdown copy gets HTML instead of fenced code. Omitting the closing `{{< /tab >}}` fails the build with `shortcode "tab" must be closed or self-closed`. Self-closing it (`{{< tab title="X" />}}`) builds, but produces an empty panel.
 * **Tab state is not addressable.** Panel IDs are generated in JavaScript at page load, and nothing reads the URL fragment, so there is no way to link to an individual tab. Avoid tabs in a section that support macros, Kapa answers, or other pages link into. Converting `###` subheadings into tabs also deletes their anchors, so grep `content/` and `layouts/` for inbound links to those slugs first.
 * **Tabs shorten the table of contents.** Tab titles are not headings, so they do not appear in the page contents. That is usually the point, but the reader loses the at-a-glance list of options unless something else on the page — a lead-in sentence or a comparison table — provides one.
 
@@ -212,7 +213,7 @@ Switching is JavaScript, so a clean build does not prove a group works. Load the
 
 ### tab
 
-A single tab panel. Only valid as a child of `tabs`. Always call it as a container using the `{{%` and `%}}` delimiters, so that its content renders as Markdown.
+A single tab panel. Only valid as a child of `tabs`. Always call it as a container using the `{{<` and `>}}` delimiters. The shortcode renders its content as Markdown.
 
 **Parameters**
 
