@@ -147,7 +147,7 @@ The widget loads from `/rumble/bar/` and requires the `js/rumble/base.js` module
 
 ### openapi
 
-Embeds an OpenAPI specification viewer (Scalar UI) styled to fit Chainguard Academy.
+Embeds an OpenAPI specification viewer (Scalar UI) styled to fit Chainguard Docs.
 
 **Parameters**
 

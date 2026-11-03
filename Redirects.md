@@ -1,6 +1,6 @@
 ## Context
 
-Previously, Chainguard Academy used two kinds of redirects.
+Previously, the docs site used two kinds of redirects.
 
 - Meta refresh redirects (created by Hugo aliases)
 - 301 redirects (created as rewrite rules in nginx)
@@ -16,7 +16,7 @@ Currently, there are two ways of creating a redirect:
 1. Add an alias to frontmatter in Hugo. This will automatically generate a 301 redirect in our nginx configuration.
 2. Create a rule directly in our nginx configuration.
 
-Say there is a historical page, `https://edu.chainguard.dev/administration/updates`, and we want to move it permanently to the `https://edu.chainguard.dev/images/updates` path on edu. We would move that page to the correct folder, then create an alias pointing to the previous URL.
+Say there is a historical page, `/administration/updates`, and we want to move it permanently to the `/images/updates` path. We would move that page to the correct folder, then create an alias pointing to the previous URL.
 
 Creating rules directly in the nginx configuration can be done in situations where there is no destination page on edu, such as if we need to redirect to an external resource
 

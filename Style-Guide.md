@@ -1,6 +1,6 @@
 In cases that aren't covered by the [official Chainguard Style guide](https://chainguard.atlassian.net/wiki/spaces/Sales/pages/355041291/Chainguard+Written+Style+Guide), Chainguard's Documentation team follows the [Google developer documentation style guide](https://developers.google.com/style) in our written resources.
 
-There are, however, a number of exceptions where we've elected to deviate from Google's style guide. Most of these cases relate to how we render code blocks in our documentation, and these are outlined in the following sections. The other pages in this wiki highlight other exceptions, as well as specific instructions and policies relating to the Chainguard Academy platform.
+There are, however, a number of exceptions where we've elected to deviate from Google's style guide. Most of these cases relate to how we render code blocks in our documentation, and these are outlined in the following sections. The other pages in this wiki highlight other exceptions, as well as specific instructions and policies relating to Chainguard Docs.
 
 
 ## Code snippets in written resources
@@ -158,7 +158,7 @@ Notice that this example doesn’t tell the reader to use `nano` directly. Inste
 
 ## Placeholder values
 
-Google's Style Guide has [detailed instructions](https://developers.google.com/style/placeholders) on how to format placeholder values in code examples. However, Chainguard Academy doesn't currently have a reliable means of adding the same variable highlighting that Google describes. For this reason, we have our own ways of representing placeholder values.
+Google's Style Guide has [detailed instructions](https://developers.google.com/style/placeholders) on how to format placeholder values in code examples. However, Chainguard Docs doesn't currently have a reliable means of adding the same variable highlighting that Google describes. For this reason, we have our own ways of representing placeholder values.
 
 The default way to represent placeholder values is to precede the placeholder with a dollar sign and capitalize the entire placeholder. For example:
 
@@ -182,4 +182,4 @@ chainctl images ls -o table --parent <organization>
 
 ## Other important style notes
 
-* Never use H1 headings. The largest heading that should appear on an Academy resource is an H2.
+* Never use H1 headings. The largest heading that should appear on a docs page is an H2.

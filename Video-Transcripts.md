@@ -1,6 +1,6 @@
 ## Video Transcript Timestamps
 
-Videos are one of our official Academy content types and, in order to keep our resources inclusive, we aim to include a transcript with each video we publish.
+Videos are one of our official docs content types and, in order to keep our resources inclusive, we aim to include a transcript with each video we publish.
 
 Our videos are hosted on YouTube which generates video transcripts automatically. However, there isn’t an easy way to copy the transcript of a video while retaining the timestamp URLs.
 

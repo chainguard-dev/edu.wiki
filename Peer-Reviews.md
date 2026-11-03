@@ -42,4 +42,4 @@
 * Broad notes / suggestions
     * Some of these processes are relaxed for small updates
     * If something is time sensitive, the author can push and prod to get it reviewed quickly but it's best to coordinate with someone else ahead of time in cases requiring a quick turnaround
-    * We use relative URLs to interlink Academy content
+    * We use relative URLs to interlink docs content

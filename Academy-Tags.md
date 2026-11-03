@@ -1,4 +1,4 @@
-Tags are used to help users quickly discover resources relevant to their needs. Tags will also be useful for track Academy metrics in the future.
+Tags are used to help users quickly discover resources relevant to their needs. Tags will also be useful for track docs metrics in the future.
 
 Currently, tags are based on:
 * **Content topics** covered in the content, such as tools (Enforce, apko, etc), orgs/standards (OCI, SLSA, etc), and other relevant topics (SBOMs, etc).

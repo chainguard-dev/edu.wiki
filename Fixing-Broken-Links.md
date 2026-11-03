@@ -1,4 +1,4 @@
-The resources on Chainguard Academy include many links, both external URLs and relative links. These help to provide readers with additional resources and context, as well as improving discoverability of our own documentation.
+The resources in Chainguard Docs include many links, both external URLs and relative links. These help to provide readers with additional resources and context, as well as improving discoverability of our own documentation.
 
 With so many links, it's bound to happen that some will eventually break. Broken links damage the user experience by sending readers to dead ends instead of the information they need. They erode trust in documentation quality and can make Chainguard appear unmaintained or unreliable. Search engines penalize sites with high rates of broken outbound and internal links, reducing organic discoverability of our content. Catching and fixing them regularly keeps the docs accurate as upstream projects rename pages and reorganize their sites. It also reflects Chainguard's commitment to maintaining high-quality documentation.
 
@@ -32,7 +32,7 @@ Check the URLs pasted into this conversation for broken links.
 Remote URL: !`git remote get-url origin 2>/dev/null || echo "unknown"`
 
 Based on the remote URL:
-- If the remote is `chainguard-dev/edu` or `chainguard-images/images-private`, the base URL for relative links (those starting with `/`) is `https://edu.chainguard.dev`
+- If the remote is `chainguard-dev/edu` or `chainguard-images/images-private`, the base URL for relative links (those starting with `/`) is `https://www.chainguard.dev/docs`
 
 ## Step 2: Parse the URL list
 
@@ -54,7 +54,7 @@ Extract each `url:` value and its associated `files:` list.
 Write and run a bash script that:
 
 1. Takes the extracted URLs as input
-2. For relative URLs (starting with `/`), prepends `https://edu.chainguard.dev`
+2. For relative URLs (starting with `/`), prepends `https://www.chainguard.dev/docs`
 3. Checks each URL with curl:
    ```bash
    curl -s -o /dev/null -w "%{http_code}" --max-time 15 -L "URL_HERE"
@@ -94,6 +94,6 @@ If no broken URLs are found, say so clearly.
   /check-urls <paste YAML here>                                                   
                                                                         
   The skill resolves relative URLs (starting with /) to                 
-  https://edu.chainguard.dev, curls each URL sequentially to avoid rate
+  https://www.chainguard.dev/docs, curls each URL sequentially to avoid rate
   limiting, and reports which URLs are broken along with the files that 
   reference them. 401s are treated as OK (auth-gated pages).
