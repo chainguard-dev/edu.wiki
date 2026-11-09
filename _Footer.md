@@ -16,3 +16,4 @@
 * [Peer Reviews](https://github.com/chainguard-dev/edu/wiki/Peer-Reviews)
 * [Fixing Broken Links](https://github.com/chainguard-dev/edu/wiki/Fixing-Broken-Links)
 * [Shortcodes](https://github.com/chainguard-dev/edu/wiki/Shortcodes)
+* [Linking to the AI assistant](https://github.com/chainguard-dev/edu/wiki/Linking-to-the-AI-assistant)
