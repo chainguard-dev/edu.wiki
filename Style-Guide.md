@@ -158,27 +158,38 @@ Notice that this example doesn’t tell the reader to use `nano` directly. Inste
 
 ## Placeholder values
 
-Google's Style Guide has [detailed instructions](https://developers.google.com/style/placeholders) on how to format placeholder values in code examples. However, Chainguard Docs doesn't currently have a reliable means of adding the same variable highlighting that Google describes. For this reason, we have our own ways of representing placeholder values.
+A placeholder is a value in a command or code sample that readers replace with their own, such as the name of their organization. Chainguard Docs follows [Google's guidance on placeholders](https://developers.google.com/style/placeholders), except where this section says otherwise.
 
-The default way to represent placeholder values is to precede the placeholder with a dollar sign and capitalize the entire placeholder. For example:
-
-````
-```shell
-chainctl images ls -o table --parent $ORGANIZATION
-```
-````
-
-This treats the placeholder as though it is an environment variable and, if they choose to do so, customers can add the appropriate environment variable and follow along with our docs by copying and pasting commands directly.
-
-However, there are cases where a resource instructs readers to actually create environment variables to follow along. Using the environment variable-style placeholders in such cases can get confusing, so we also allow for placeholders to be represented by putting them between `<` and `>` symbles, like so:
-
+Write placeholders in uppercase, with underscores between words. Don't add a dollar sign or angle brackets:
 
 ````
 ```shell
-chainctl images ls -o table --parent <organization>
+chainctl images ls --parent ORGANIZATION
 ```
 ````
 
+Name each placeholder for the value it stands for, such as `IDENTITY_ID` or `PULL_TOKEN`. Don't use possessive prefixes like `YOUR_` or `MY_`, and don't use names that carry no meaning, like `foo` or `xxx`. Use the same name for the same value throughout a page.
+
+In text, wrap placeholders in backticks. Google also italicizes them, but Chainguard Docs doesn't.
+
+Explain each placeholder the first time it appears on a page, usually in the sentence that introduces the code sample:
+
+```
+Replace `ORGANIZATION` with the name of your Chainguard organization:
+```
+
+### Placeholders and environment variables
+
+Some pages have readers set an environment variable in one step and use it in later commands, so they can copy and paste those commands as written. In those commands, `$VARIABLE` is a real environment variable, not a placeholder, so keep the dollar sign. Keep it for standard variables such as `$HOME` and `$PATH` too.
+
+In the command that sets the variable, the value is the placeholder. Give the placeholder a different name from the variable, so readers can tell which part to replace:
+
+````
+```shell
+export ORGANIZATION=ORGANIZATION_NAME
+chainctl images ls --parent $ORGANIZATION
+```
+````
 
 ## Other important style notes
 
