@@ -160,33 +160,39 @@ Notice that this example doesn’t tell the reader to use `nano` directly. Inste
 
 A placeholder is a value in a command or code sample that readers replace with their own, such as the name of their organization. Chainguard Docs follows [Google's guidance on placeholders](https://developers.google.com/style/placeholders), except where this section says otherwise.
 
-Write placeholders in uppercase, with underscores between words. Don't add a dollar sign or angle brackets:
+Write placeholders in uppercase, with underscores between words, and wrap each one in double square brackets. Don't add a dollar sign or angle brackets:
 
 ````
 ```shell
-chainctl images ls --parent ORGANIZATION
+chainctl images ls --parent [[ORGANIZATION]]
 ```
 ````
 
-Name each placeholder for the value it stands for, such as `IDENTITY_ID` or `PULL_TOKEN`. Don't use possessive prefixes like `YOUR_` or `MY_`, and don't use names that carry no meaning, like `foo` or `xxx`. Use the same name for the same value throughout a page.
+The site removes the brackets and shows the name in italics and a different color, so readers can tell which values to replace. This works in prose, inline code, and code blocks. When readers copy a code block, they get the plain name, such as `ORGANIZATION`. The brackets still show in GitHub and in your editor, which is expected.
 
-In text, wrap placeholders in backticks. Google also italicizes them, but Chainguard Docs doesn't.
+The site styles a marker only when the name inside it is uppercase letters, digits, and underscores, with no spaces. It leaves `[[organization]]` or `[[ ORGANIZATION ]]` as typed, so check the preview if a placeholder isn't styled.
+
+Name each placeholder for the value it stands for, such as `[[IDENTITY_ID]]` or `[[PULL_TOKEN]]`. Don't use possessive prefixes like `YOUR_` or `MY_`, and don't use names that carry no meaning, like `foo` or `xxx`. Use the same name for the same value throughout a page.
+
+In text, wrap placeholders in backticks as well as brackets. Don't add italics yourself, because the site styles the placeholder for you.
 
 Explain each placeholder the first time it appears on a page, usually in the sentence that introduces the code sample:
 
 ```
-Replace `ORGANIZATION` with the name of your Chainguard organization:
+Replace `[[ORGANIZATION]]` with the name of your Chainguard organization:
 ```
+
+Mark only values that readers replace. Don't mark real environment variables, column names in command output, or literal values, even when they're uppercase.
 
 ### Placeholders and environment variables
 
-Some pages have readers set an environment variable in one step and use it in later commands, so they can copy and paste those commands as written. In those commands, `$VARIABLE` is a real environment variable, not a placeholder, so keep the dollar sign. Keep it for standard variables such as `$HOME` and `$PATH` too.
+Some pages have readers set an environment variable in one step and use it in later commands, so they can copy and paste those commands as written. In those commands, `$VARIABLE` is a real environment variable, not a placeholder, so keep the dollar sign and don't add brackets. Keep the dollar sign for standard variables such as `$HOME` and `$PATH` too.
 
-In the command that sets the variable, the value is the placeholder. Give the placeholder a different name from the variable, so readers can tell which part to replace:
+In the command that sets the variable, the value is the placeholder. Mark it, and give it a different name from the variable, so readers can tell which part to replace:
 
 ````
 ```shell
-export ORGANIZATION=ORGANIZATION_NAME
+export ORGANIZATION=[[ORGANIZATION_NAME]]
 chainctl images ls --parent $ORGANIZATION
 ```
 ````
