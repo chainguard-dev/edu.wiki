@@ -284,6 +284,16 @@ Most blurbs take no parameters and exist to keep recurring explanations consiste
 
 Explains cryptographic attestations and their role in associating SBOMs and SLSA provenance with container images. No parameters.
 
+### blurb/brew-upgrade-chainctl
+
+Note for readers who installed `chainctl` with Homebrew before November 24, 2026. Their formula stays at version 0.2.407, and `brew upgrade chainctl` fails, so the note links to the steps that move a formula installation to the cask. Place it after any sentence that tells readers to run `brew upgrade chainctl`. Markdown source, so call it with `{{% %}}`. No parameters.
+
+**Example**
+
+```
+{{% blurb/brew-upgrade-chainctl %}}
+```
+
 ### blurb/cuda
 
 Explains CUDA setup requirements and links to cloud GPU options (Google Cloud Deep Learning VMs, AWS ML AMIs). No parameters.
