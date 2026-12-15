@@ -26,7 +26,7 @@ If your template uses `.Inner`, callers must close the tag (paired or self-closi
 - [Callouts and notes](#callouts-and-notes) — `alert`, `note`, `beta`
 - [Media and embeds](#media-and-embeds) — `audio`, `rumble`, `openapi`
 - [Layout and interactivity](#layout-and-interactivity) — `tabs`, `tab`, `opendetails`, `icon`
-- [Reusable blurbs](#reusable-blurbs) — eighteen `blurb/*` fragments
+- [Reusable blurbs](#reusable-blurbs) — `athena`, `attestation`, `brew-upgrade-chainctl`, `chainctl-auth`, `checks-workspaces-help`, `cuda`, `cvss`, `deep-learning`, `distroless`, `free-tier-message`, `hidden-chainctl-commands`, `images`, `images-advanced`, `install_syft`, `jfrog-token`, `libraries-update-hashes-permissions`, `libraries-verify-permissions`, `multistage`, `noproxy`, `sbom`, `spdx`, `technology-preview`, `why_ca`, `wolfi`
 - [Package and image mappings](#package-and-image-mappings) — three `package-mappings/*` tables
 
 ---
@@ -280,6 +280,10 @@ Blurbs are static or lightly parameterized snippets stored in `layouts/shortcode
 
 Most blurbs take no parameters and exist to keep recurring explanations consistent across pages.
 
+### blurb/athena
+
+Two paragraphs on how Chainguard Libraries delivers fixed packages through the [Athena](https://www.chainguard.dev/athena) coalition: to Athena members first, and to Chainguard customers after public disclosure. It contains Markdown links, so call it with `{{% %}}`. No parameters.
+
 ### blurb/attestation
 
 Explains cryptographic attestations and their role in associating SBOMs and SLSA provenance with container images. No parameters.
@@ -292,6 +296,34 @@ Note for readers who installed `chainctl` with Homebrew before November 24, 2026
 
 ```
 {{% blurb/brew-upgrade-chainctl %}}
+```
+
+### blurb/chainctl-auth
+
+Note that `chainctl auth login` supports other login flows, such as device-code login and assumable identities for CI, with a link to Authentication options.
+
+| Name | Required | Description |
+| --- | --- | --- |
+| `console` | no | Set to `true` to add a sentence saying the task can also be done in the Chainguard Console. |
+
+**Example**
+
+```
+{{< blurb/chainctl-auth console="true" >}}
+```
+
+### blurb/checks-workspaces-help
+
+Sentence pointing readers to a channel in the Chainguard community Slack for questions and support, with the invite link. Markdown source.
+
+| Name | Required | Description |
+| --- | --- | --- |
+| `channel` | yes | Slack channel name without the `#`, such as `checks-questions`. |
+
+**Example**
+
+```
+{{% blurb/checks-workspaces-help channel="checks-questions" %}}
 ```
 
 ### blurb/cuda
@@ -310,17 +342,13 @@ Explains deep learning, neural networks, and applications such as speech-to-text
 
 One-sentence definition of distroless container images. No parameters.
 
-### blurb/enforce-domains
-
-Renders a table of domains to allowlist for Chainguard policy enforcement. Pulls data from `site.Data.domains`, so updates happen in the data file rather than in each page. No parameters.
-
-### blurb/enforce-ips
-
-Renders a list of IP addresses to allowlist. Pulls from `site.Data.ips`. No parameters.
-
 ### blurb/free-tier-message
 
 Blockquote announcing the November 2024 free-tier changes for Chainguard Containers. No parameters.
+
+### blurb/hidden-chainctl-commands
+
+Explains that `chainctl` 0.2.390 and earlier don't list `chainctl checks` and `chainctl develop` in `chainctl --help`, although both commands still run. Markdown source. No parameters.
 
 ### blurb/images
 
@@ -348,6 +376,34 @@ Multi-method install guide for Syft (shell script, Homebrew, container). Markdow
 
 Step-by-step instructions for generating a JFrog Artifactory access token and configuring `docker login`. No parameters.
 
+### blurb/libraries-update-hashes-permissions
+
+Note on the roles `chainctl libraries update-hashes` needs, because it creates a pull token, and how to run it with only a pull role. Markdown source.
+
+| Name | Required | Description |
+| --- | --- | --- |
+| `ecosystem` | yes | Libraries ecosystem, such as `python` or `javascript`. Used in the role names and in the link to that ecosystem's authentication section. |
+
+**Example**
+
+```
+{{% blurb/libraries-update-hashes-permissions ecosystem="python" %}}
+```
+
+### blurb/libraries-verify-permissions
+
+Note on the roles `chainctl libraries verify` needs, because it creates a pull token, and how to verify with only a pull role. Markdown source.
+
+| Name | Required | Description |
+| --- | --- | --- |
+| `ecosystem` | no | Libraries ecosystem, such as `java`. Omit it on pages that cover every ecosystem, and the note names the roles generically. |
+
+**Example**
+
+```
+{{% blurb/libraries-verify-permissions ecosystem="java" %}}
+```
+
 ### blurb/multistage
 
 Explains multi-stage Docker builds and the security benefits of `-dev` vs. production variants. No parameters.
@@ -363,6 +419,20 @@ Short definition of SBOMs with a link to the longer write-up at `/open-source/sb
 ### blurb/spdx
 
 Short definition of the SPDX file format. Markdown source. No parameters.
+
+### blurb/technology-preview
+
+Legal statement that a product is a Technology Preview under the Master Service and License Agreement: not recommended for production, or for personal or regulated data, unless Chainguard authorizes it. Markdown source.
+
+| Name | Required | Description |
+| --- | --- | --- |
+| `product` | yes | Product name, such as `Chainguard Workspaces`. |
+
+**Example**
+
+```
+{{% blurb/technology-preview product="Chainguard Workspaces" %}}
+```
 
 ### blurb/why_ca
 
